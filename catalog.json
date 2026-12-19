@@ -14,7 +14,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "claude-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/claude-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/claude-3.zip",
+    "path": "packs/claude-3.zip"
   },
   {
     "id": "deepseek",
@@ -31,7 +32,8 @@
     },
     "license": "CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Original character: 上善无形; illustration: ZipZipPipe; rigged and posed for AgentSpeed.",
     "file": "deepseek-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/deepseek-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/deepseek-3.zip",
+    "path": "packs/deepseek-3.zip"
   },
   {
     "id": "gemini",
@@ -48,7 +50,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "gemini-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/gemini-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/gemini-3.zip",
+    "path": "packs/gemini-3.zip"
   },
   {
     "id": "glm",
@@ -65,7 +68,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "glm-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/glm-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/glm-3.zip",
+    "path": "packs/glm-3.zip"
   },
   {
     "id": "gpt",
@@ -82,7 +86,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "gpt-4.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/gpt-4.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/gpt-4.zip",
+    "path": "packs/gpt-4.zip"
   },
   {
     "id": "grok",
@@ -99,7 +104,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "grok-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/grok-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/grok-3.zip",
+    "path": "packs/grok-3.zip"
   },
   {
     "id": "hunyuan",
@@ -116,7 +122,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "hunyuan-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/hunyuan-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/hunyuan-3.zip",
+    "path": "packs/hunyuan-3.zip"
   },
   {
     "id": "jev",
@@ -133,7 +140,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "jev-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/jev-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/jev-3.zip",
+    "path": "packs/jev-3.zip"
   },
   {
     "id": "kimi",
@@ -150,7 +158,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "kimi-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/kimi-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/kimi-3.zip",
+    "path": "packs/kimi-3.zip"
   },
   {
     "id": "llama",
@@ -167,7 +176,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "llama-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/llama-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/llama-3.zip",
+    "path": "packs/llama-3.zip"
   },
   {
     "id": "minimax",
@@ -184,7 +194,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "minimax-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/minimax-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/minimax-3.zip",
+    "path": "packs/minimax-3.zip"
   },
   {
     "id": "mistral",
@@ -201,7 +212,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "mistral-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/mistral-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/mistral-3.zip",
+    "path": "packs/mistral-3.zip"
   },
   {
     "id": "perplexity",
@@ -218,7 +230,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "perplexity-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/perplexity-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/perplexity-3.zip",
+    "path": "packs/perplexity-3.zip"
   },
   {
     "id": "qwen",
@@ -235,7 +248,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "qwen-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/qwen-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/qwen-3.zip",
+    "path": "packs/qwen-3.zip"
   },
   {
     "id": "rwkv",
@@ -252,7 +266,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "rwkv-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/rwkv-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/rwkv-3.zip",
+    "path": "packs/rwkv-3.zip"
   },
   {
     "id": "seed",
@@ -269,7 +284,8 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "seed-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/seed-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/seed-3.zip",
+    "path": "packs/seed-3.zip"
   },
   {
     "id": "wenxin",
@@ -286,6 +302,7 @@
     },
     "license": "Illustration by ZipZipPipe, used with the artist's permission.",
     "file": "wenxin-3.zip",
-    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/wenxin-3.zip"
+    "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/wenxin-3.zip",
+    "path": "packs/wenxin-3.zip"
   }
 ]
