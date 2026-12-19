@@ -2,21 +2,21 @@
 
 [简体中文](README.md) · English
 
-17 AI character packs for noncommercial projects. Select a character for artwork details or a mirror for its ZIP.
+AI-Character-Packs is a collection of AI character assets for noncommercial projects. Each [pack](packs/) includes texture atlases, poses and rigging data. Download individual characters by version.
 
-[All archives](packs/) are byte-for-byte copies from [Agent Speed](https://github.com/zoefix/agent-speed/releases/tag/characters), including the original notices. Noncommercial use only. Keep the credits.
+Select a character name to view the artwork or choose Gitee or GitHub to download the ZIP. Keep the credits and follow the terms for each character.
 
-[ZipZipPipe’s original collection](https://www.pixiv.net/artworks/148186519) requires attribution and noncommercial use. See also [the artist’s note on adaptations](https://www.bilibili.com/video/BV1bARXBYEZz/). For DeepSeek, indicate changes and share adaptations under the same CC license linked below. Rigging and poses by zoefix. See the [Agent Speed software license](LICENSE-Agent-Speed.txt).
+[ZipZipPipe’s original collection](https://www.pixiv.net/artworks/148186519) requires attribution and noncommercial use. See also [the artist’s note on adaptations](https://www.bilibili.com/video/BV1bARXBYEZz/). For DeepSeek, indicate changes and share adaptations under the same CC license linked below.
 
 ## Integration
 
-Select an id and version in [catalog.json](catalog.json). Try downloads.github and downloads.gitee, then upstream. Check size in bytes and sha256 before extracting manifest.json. Display the artists, original authors, source links and per-pack terms. Example client: [AgentHUD](https://github.com/codezwx/AgentHUD).
+Select an id and version in [catalog.json](catalog.json). Try downloads.github and downloads.gitee. The upstream field records provenance only. Check size in bytes and sha256 before extracting manifest.json. Display the artists, original authors, source links and per-pack terms. Example client: [AgentHUD](https://github.com/codezwx/AgentHUD).
 
 ## Special thanks
 
 - [ZipZipPipe](https://genderswapai.com/zh-CN/ai-gijinka) illustrated the characters.
 - 上善无形 created the original [DeepSeek character](https://genderswapai.com/zh-CN/ai-gijinka/deepseek).
-- [Agent Speed](https://github.com/zoefix/agent-speed) by zoefix provides the character packs, poses and rigging.
+- Thanks to zoefix’s [Agent Speed](https://github.com/zoefix/agent-speed) for the initial 17 packs, including poses and rigging. See the [software license](LICENSE-Agent-Speed.txt).
 
 ## Characters
 
@@ -42,8 +42,8 @@ Select an id and version in [catalog.json](catalog.json). Try downloads.github a
 
 ## Notices and integrity
 
-The [catalog](catalog.json) preserves each pack’s original notice, artwork URL, byte size and SHA-256 digest. Check the downloaded file against [SHA256SUMS](SHA256SUMS). Pinned versions may differ from upstream’s latest versions.
+The [catalog](catalog.json) preserves each pack’s original notice, artwork URL, byte size and SHA-256 digest. Check the downloaded file against [SHA256SUMS](SHA256SUMS). When changing artwork, poses or rigging, publish a new version, document the changes and update the checksums. Keep older archives available for existing clients.
 
-The DeepSeek pack specifies CC BY-NC-SA 4.0. The other 16 packs state that Agent Speed uses the illustrations with the artist’s permission. The MIT license for software does not cover the artwork. Check each notice before reusing a pack.
+The DeepSeek pack specifies CC BY-NC-SA 4.0. The other 16 packs in the initial collection state that the original project uses the illustrations with the artist’s permission. The MIT license for software does not cover the artwork. Check each notice before reusing a pack.
 
 For corrections or concerns, please contact the maintainers through [AI-Character-Packs Issues](https://github.com/codezwx/AI-Character-Packs/issues).

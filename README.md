@@ -2,21 +2,21 @@
 
 简体中文 · [English](README.en.md)
 
-供非商业项目复用的 17 个 AI 拟人角色包。点击作品名查看角色设定，选择下载源获取 ZIP。
+AI-Character-Packs 是面向非商业项目的 AI 拟人角色资源库。每个[角色包](packs/)包含立绘图集、动作和绑定数据，可按角色和版本单独下载。
 
-[全部原包](packs/) 来自 [Agent Speed](https://github.com/zoefix/agent-speed/releases/tag/characters)，保留原始字节及包内声明。仅供非商业使用，请保留署名。
+在下方目录中点击角色名查看作品，选择 Gitee 或 GitHub 下载 ZIP。使用时请保留署名，并遵守对应角色的使用条件。
 
-[ZipZipPipe 的 Pixiv 原作合集](https://www.pixiv.net/artworks/148186519) 要求标注作者、不可商用，另见[画师的二创说明](https://www.bilibili.com/video/BV1bARXBYEZz/)。DeepSeek 娘遵循下表的 CC 协议，改编时请标明修改并按相同协议分享。角色绑定和动作来自 zoefix，附 [Agent Speed 代码许可](LICENSE-Agent-Speed.txt)。
+[ZipZipPipe 的 Pixiv 原作合集](https://www.pixiv.net/artworks/148186519) 要求标注作者、不可商用，另见[画师的二创说明](https://www.bilibili.com/video/BV1bARXBYEZz/)。DeepSeek 娘遵循下表的 CC 协议，改编时请标明修改并按相同协议分享。
 
 ## 接入方式
 
-读取 [catalog.json](catalog.json)，按 id 和 version 选择角色。依次尝试 downloads.gitee 和 downloads.github，失败时可回退至 upstream。先校验 size（字节）和 sha256，再解压读取 manifest.json。请在项目内展示画师、原作者、作品链接和逐包使用条件。接入示例见 [AgentHUD](https://github.com/codezwx/AgentHUD)。
+读取 [catalog.json](catalog.json)，按 id 和 version 选择角色。依次尝试 downloads.gitee 和 downloads.github。upstream 仅记录资源来源。先校验 size（字节）和 sha256，再解压读取 manifest.json。请在项目内展示画师、原作者、作品链接和逐包使用条件。接入示例见 [AgentHUD](https://github.com/codezwx/AgentHUD)。
 
 ## 特别鸣谢
 
 - 感谢 [ZipZipPipe](https://genderswapai.com/zh-CN/ai-gijinka) 绘制 AI 娘系列插画。
 - 感谢上善无形创作 [DeepSeek 娘](https://genderswapai.com/zh-CN/ai-gijinka/deepseek) 的原角色。
-- 感谢 zoefix 的 [Agent Speed](https://github.com/zoefix/agent-speed) 提供角色包、动作和绑定实现。
+- 感谢 zoefix 的 [Agent Speed](https://github.com/zoefix/agent-speed) 提供首批 17 个角色包及其动作和绑定数据。详见[代码许可](LICENSE-Agent-Speed.txt)。
 
 ## 角色目录
 
@@ -42,8 +42,8 @@
 
 ## 授权与校验
 
-[资源索引](catalog.json) 保留每个角色包的原始授权声明、作品链接、字节数及 SHA-256。下载后可与 [校验清单](SHA256SUMS) 对照。收录版本可能与上游最新版不同。
+[资源索引](catalog.json) 保留每个角色包的原始授权声明、作品链接、字节数及 SHA-256。下载后可与 [校验清单](SHA256SUMS) 对照。修改立绘、动作或绑定数据时，请发布新版本，记录改动并更新校验值，保留旧版文件供现有客户端使用。
 
-DeepSeek 娘的角色包标注 CC BY-NC-SA 4.0。其余 16 个角色包注明 Agent Speed 经画师许可使用插画。请按每个包的实际声明使用，软件代码的 MIT 许可不适用于角色素材。
+DeepSeek 娘的角色包标注 CC BY-NC-SA 4.0。首批收录的另外 16 个角色包注明原项目经画师许可使用插画。请按每个包的实际声明使用，软件代码的 MIT 许可不适用于角色素材。
 
 如需更正署名或反馈资源问题，请通过 [AI-Character-Packs Issues](https://github.com/codezwx/AI-Character-Packs/issues) 联系维护者。
