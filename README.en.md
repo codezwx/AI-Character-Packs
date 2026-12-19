@@ -10,7 +10,7 @@ Select a character name to view the artwork or choose Gitee or GitHub to downloa
 
 ## Integration
 
-Select an id and version in [catalog.json](catalog.json). Try downloads.github and downloads.gitee. The upstream field records provenance only. Check size in bytes and sha256 before extracting manifest.json. Display the artists, original authors, source links and per-pack terms. Example client: [AgentHUD](https://github.com/codezwx/AgentHUD).
+See the [integration and publishing guide](INTEGRATION.md) and the [agent instructions](AGENTS.md). Verify the [signed catalog](catalog.signed.json) using the pinned public key before updating. Use only GitHub and Gitee for downloads. The [plain catalog](catalog.json) is for reference. Keep artwork credits and terms visible. Example client: [AgentHUD](https://github.com/codezwx/AgentHUD).
 
 ## Special thanks
 

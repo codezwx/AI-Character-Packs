@@ -1,0 +1,7 @@
+{
+  "name": "ai-character-packs",
+  "private": true,
+  "engines": {"node": ">=20"},
+  "scripts": {"check": "node scripts/catalog.mjs check", "build": "node scripts/catalog.mjs build", "test": "node --test scripts/catalog.test.mjs", "publish:packs": "node scripts/publish.mjs"},
+  "dependencies": {"adm-zip":"0.6.1"}
+}

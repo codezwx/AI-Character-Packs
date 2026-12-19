@@ -10,7 +10,9 @@ AI-Character-Packs 是面向非商业项目的 AI 拟人角色资源库。每个
 
 ## 接入方式
 
-读取 [catalog.json](catalog.json)，按 id 和 version 选择角色。依次尝试 downloads.gitee 和 downloads.github。upstream 仅记录资源来源。先校验 size（字节）和 sha256，再解压读取 manifest.json。请在项目内展示画师、原作者、作品链接和逐包使用条件。接入示例见 [AgentHUD](https://github.com/codezwx/AgentHUD)。
+自动更新请先阅读 [接入与发布指南](INTEGRATION.md)。客户端使用固定公钥验证 [签名目录](catalog.signed.json)，按版本选择角色，仅从 Gitee 或 GitHub 下载。[资源索引](catalog.json) 方便人工查阅。upstream 仅记录出处。请展示画师、原作者、作品链接及使用条件。
+
+维护者和 AI 助手请从 [AGENTS.md](AGENTS.md) 开始。接入示例见 [AgentHUD](https://github.com/codezwx/AgentHUD)。
 
 ## 特别鸣谢
 

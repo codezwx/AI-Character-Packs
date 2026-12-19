@@ -1,0 +1,225 @@
+{
+  "revision": 1,
+  "characters": {
+    "claude": {
+      "version": 3,
+      "models": [
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-desktop",
+        "claude-ai"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/claude-3.zip"
+    },
+    "deepseek": {
+      "version": 3,
+      "models": [
+        "deepseek",
+        "deep-seek",
+        "deepseek-ai"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/deepseek-3.zip"
+    },
+    "gemini": {
+      "version": 3,
+      "models": [
+        "google",
+        "gemini",
+        "gemma",
+        "vertex",
+        "vertexai",
+        "google-ai",
+        "palm",
+        "bard"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/gemini-3.zip"
+    },
+    "glm": {
+      "version": 3,
+      "models": [
+        "zhipu",
+        "zhipuai",
+        "glm",
+        "z-ai",
+        "zai",
+        "bigmodel",
+        "chatglm",
+        "codegeex",
+        "cogview"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/glm-3.zip"
+    },
+    "gpt": {
+      "version": 4,
+      "models": [
+        "openai",
+        "gpt",
+        "chatgpt",
+        "codex",
+        "gpt-oss",
+        "o1",
+        "o3",
+        "o4"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/gpt-4.zip"
+    },
+    "grok": {
+      "version": 3,
+      "models": [
+        "xai",
+        "x-ai",
+        "grok",
+        "grok-build"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/grok-3.zip"
+    },
+    "hunyuan": {
+      "version": 3,
+      "models": [
+        "tencent",
+        "hunyuan",
+        "hunyuan-ai"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/hunyuan-3.zip"
+    },
+    "jev": {
+      "version": 3,
+      "models": [
+        "jev",
+        "jev-ai"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/jev-3.zip"
+    },
+    "kimi": {
+      "version": 3,
+      "models": [
+        "moonshot",
+        "moonshotai",
+        "kimi",
+        "kimi-code"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/kimi-3.zip"
+    },
+    "llama": {
+      "version": 3,
+      "models": [
+        "meta",
+        "meta-llama",
+        "llama",
+        "llama-ai"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/llama-3.zip"
+    },
+    "minimax": {
+      "version": 3,
+      "models": [
+        "minimax",
+        "minimax-ai",
+        "abab",
+        "hailuo"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/minimax-3.zip"
+    },
+    "mistral": {
+      "version": 3,
+      "models": [
+        "mistral",
+        "mistralai",
+        "mixtral",
+        "codestral",
+        "devstral",
+        "magistral"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/mistral-3.zip"
+    },
+    "perplexity": {
+      "version": 3,
+      "models": [
+        "perplexity",
+        "pplx",
+        "sonar"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/perplexity-3.zip"
+    },
+    "qwen": {
+      "version": 3,
+      "models": [
+        "alibaba",
+        "aliyun",
+        "dashscope",
+        "qwen",
+        "qwenlm",
+        "tongyi",
+        "qwq",
+        "qvq",
+        "wanx"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/qwen-3.zip"
+    },
+    "rwkv": {
+      "version": 3,
+      "models": [
+        "rwkv",
+        "rwkv-ai"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/rwkv-3.zip"
+    },
+    "seed": {
+      "version": 3,
+      "models": [
+        "bytedance",
+        "doubao",
+        "seed",
+        "volcengine",
+        "volces",
+        "ark"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/seed-3.zip"
+    },
+    "wenxin": {
+      "version": 3,
+      "models": [
+        "baidu",
+        "wenxin",
+        "ernie",
+        "qianfan"
+      ],
+      "minAppVersion": "2.2.2",
+      "changelog": {},
+      "upstream": "https://github.com/zoefix/agent-speed/releases/download/characters/wenxin-3.zip"
+    }
+  }
+}
